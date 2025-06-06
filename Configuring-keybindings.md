@@ -4,14 +4,21 @@ You can configure how your system responds to key presses by editing the `keybin
 
 ## Table of contents
 
-## Getting started
+* [Getting Started](#getting-started)
+* [Editing Keybindings](#editing-keybindings)
+  * [Understanding the Syntax](#understanding-the-syntax)
+  * [Variables](#variables)
+* [Reloading Keybindings](#reloading-keybindings)
+* [What if I Break it?](#what-if-i-break-it)
+
+## Getting Started
 
 The keybindings are stored at `~/.config/.theom/keybindings.conf`. `keybindings.conf` uses the same syntax as of the i3wm configuration file because `keybindings.conf` is a part of i3wm.
 
 > [!CAUTION]
 > `keybindings.conf` is a part of the window manager, be careful when editing it.
 
-## Editing keybindings
+## Editing Keybindings
 
 ### Understanding the syntax
 
@@ -48,7 +55,7 @@ Mod is the only variable defined in the config by default. If you want to make y
 
 If you completed editing the keybindings, you reload them by restarting the window manager. You can restart the window manager by running `i3-msg restart` in the terminal or by pressing `Super+Shift+r` (default keybinding).
 
-## What if I break it?
+## What if I Break it?
 
 Theom is very strict about configuring and follows the unix principles, if you break something, nothing will save you.
 
@@ -62,3 +69,4 @@ rm ~/.config/.theom/keybindings.conf # If you remove the config, then the next t
 cp /usr/share/theom/config/.theom/keybindings.conf ~/.config/.theom/ # Restore the default config
 ```
 3. Re-login
+***

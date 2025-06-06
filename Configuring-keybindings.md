@@ -64,9 +64,12 @@ So, if you break the keybindings, do these setps:
 1. Open the terminal. If you cant open it, then enter into the TTY (Ctrl+Alt+F3)
 2. Remove your current config or restore the default config:
 ```bash
-rm ~/.config/.theom/keybindings.conf # If you remove the config, then the next time you login, theom will automatically restore the config.
+# Option 1: Remove and let Theom auto-regenerate the default config on next login
+rm ~/.config/.theom/keybindings.conf
 
-cp /usr/share/theom/config/.theom/keybindings.conf ~/.config/.theom/ # Restore the default config
+
+# Option 2: Manually restore the default keybindings
+cp /usr/share/theom/config/.theom/keybindings.conf ~/.config/.theom/
 ```
 3. Re-login
 ***

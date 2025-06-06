@@ -1,4 +1,4 @@
-# Keyboard shortcuts (default)
+# Keyboard shortcuts
 
 > The `mod` key is also known as the windows key.
 
@@ -57,7 +57,3 @@
   - `l` / `Up` — Shrink height
   - `semicolon` / `Right` — Grow width
   - `Enter` / `Escape` / `mod+r` — Exit resize mode
-
-# Editing keyboard shortcuts
-
-The keyboard shortcuts can be edited by changing the keybindings of each function at `~/.config/.theom/keybindings.conf`

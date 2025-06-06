@@ -61,7 +61,7 @@ Theom is very strict about configuring and follows the unix principles, if you b
 
 So, if you break the keybindings, do these setps:
 
-1. Open the terminal. If you cant open it, then enter into the TTY (Ctrl+Alt+F3)
+1. Try opening a terminal. If you can't, press `Ctrl + Alt + F3` to enter a TTY.
 2. Remove your current config or restore the default config:
 ```bash
 # Option 1: Remove and let Theom auto-regenerate the default config on next login

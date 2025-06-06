@@ -50,9 +50,11 @@ If you completed editing the keybindings, you reload them by restarting the wind
 
 ## What if I break it?
 
-If you break the keybinding, do these setps:
+Theom is very strict about configuring and follows the unix principles, if you break something, nothing will save you.
 
-1. Enter into the TTY (Ctrl+Alt+F3)
+So, if you break the keybindings, do these setps:
+
+1. Open the terminal. If you cant open it, then enter into the TTY (Ctrl+Alt+F3)
 2. Remove your current config or restore the default config:
 ```bash
 rm ~/.config/.theom/keybindings.conf # If you remove the config, then the next time you login, theom will automatically restore the config.

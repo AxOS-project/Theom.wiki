@@ -3,7 +3,7 @@
 The main configuration file for Theom is located at:
 
 ```
-~/.config/.theom/config.toml
+~/.config/theom/config.toml
 ```
 
 This file controls system-wide settings like themes, widgets, compositor modes, and more.

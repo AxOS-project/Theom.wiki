@@ -66,7 +66,7 @@ So, if you break the keybindings, do these setps:
 ```bash
 # Option 1: Remove and let Theom auto-regenerate the default config on next login
 rm ~/.config/.theom/keybindings.conf
-
+theom-setup # regenerates the configuration
 
 # Option 2: Manually restore the default keybindings
 cp /usr/share/theom/config/.theom/keybindings.conf ~/.config/.theom/
